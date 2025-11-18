@@ -1,0 +1,7 @@
+org 0000H
+	MOV A,20H
+	MOV B,21H
+	ADD A,B
+	MOV 23H,A
+	MOV 24H,C
+	
